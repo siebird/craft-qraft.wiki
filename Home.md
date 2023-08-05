@@ -2,6 +2,8 @@
 
 QRaft is an advanced QR code generator that seamlessly integrates with your CraftCMS installation, providing you with unlimited QR code generation capabilities without relying on external third-party tools.
 
+## [View QRaft on the Plugin Store](google.com)
+
 ## Features:
 
 ### Built-in QR code generation:
@@ -18,8 +20,12 @@ For a detailed guide on using these features, please check out the guide for [bu
 ### Frontend QR code generation:
 QRaft enables you to generate custom QR codes directly on the frontend of your website using its global variable, as easy as
 `{{ craft.qraft.qr("hello world") }}`. 
-This feature supports the same level of customization available in the backend QR code generation. [Check out the detailed guide here](google.com).
+
+This feature supports the same level of customization available in the backend QR code generation. 
+
+[Check out the detailed guide here](google.com).
 
 ### Extensibility:
-QRaft is designed to be easily extended to work with your own plugins and modules. You can use its dedicated endpoint to integrate QR code generation into your custom solutions. 
+QRaft is designed to be easily extended to work with your own plugins and modules. You can use its dedicated endpoint to integrate QR code generation into your custom solutions.
+
 [Click here for more information on this functionality.](google.com)
