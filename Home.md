@@ -19,7 +19,7 @@ For a detailed guide on using these features, please check out the guide for [bu
 
 ### Frontend QR code generation:
 QRaft enables you to generate custom QR codes directly on the frontend of your website using its global variable, as easy as
-`{{ craft.qraft.qr("hello world") }}`. 
+`{{ craft.qraft.qr("hello world") }}`
 
 This feature supports the same level of customization available in the backend QR code generation. 
 
