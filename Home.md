@@ -25,7 +25,7 @@ QRaft enables you to generate custom QR codes directly on the frontend of your w
 
 This feature supports the same level of customization available in the backend QR code generation. 
 
-[Check out the detailed guide here](google.com).
+[Check out the detailed guide here](Frontend-generation).
 
 ### Extensibility
 QRaft is designed to be easily extended to work with your own plugins and modules. You can use its dedicated endpoint to integrate QR code generation into your custom solutions.
