@@ -4,6 +4,8 @@ QRaft is an advanced QR code generator that seamlessly integrates with your Craf
 
 ### [View QRaft on the Plugin Store](google.com)
 
+![The QRaft generator](https://i.ibb.co/kGhbDfr/qraft-generator.png)
+
 ## Features:
 
 ### Built-in QR code generation:
