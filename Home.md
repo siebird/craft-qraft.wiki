@@ -6,7 +6,8 @@ QRaft is an advanced QR code generator that seamlessly integrates with your Craf
 
 ### Built-in QR code generation:
 QRaft allows you to generate QR codes directly within the Control Panel.
-### Instant generation, direct download
+
+### Instant generation, easy download
 QRaft uses the lightning-fast endroid/qrcode library to generate the QRs. You can then download them directly to your device for immediate use!
 ### QRaft PRO edition for advanced customization: 
 With QRaft PRO, you can alter the QR code's color, transparency, and even add your logo to the center of the QR code.
