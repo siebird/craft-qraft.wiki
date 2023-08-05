@@ -27,7 +27,7 @@ This feature supports the same level of customization available in the backend Q
 
 [Check out the detailed guide here](Frontend-generation).
 
-### Extensibility
-QRaft is designed to be easily extended to work with your own plugins and modules. You can use its dedicated endpoint to integrate QR code generation into your custom solutions.
+### Integration
+QRaft is designed to be easily integrated and work with your own plugins and modules. You can use its dedicated endpoint to create and import QR codes into your custom solutions.
 
-[Click here for more information on this functionality.](google.com)
+[Click here for more information on this functionality.](Integration)
