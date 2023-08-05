@@ -18,4 +18,6 @@ composer require orbital-flight/craft-qraft
 ```
 
 After installation, you can head to the plugin settings if you wish to change the default QR size or hide the generator from the controle panel.
+
+
 ![The QRaft settings](https://i.ibb.co/nPgVGjp/qraft-settings.png)
