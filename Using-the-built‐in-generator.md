@@ -12,4 +12,4 @@ Note that SVG logos are currently not supported.
 
 Once your options are set, the qr is intantly generated. If you used colors or transparency we recommend testing it with your phone before downloading it to check readability.
 
-![The QRaft result](https://i.ibb.co/hKLS8CF/qraft-result.png)
+![The QRaft result](https://i.ibb.co/bzWVtq3/qraft-result.png)
