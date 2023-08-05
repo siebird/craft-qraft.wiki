@@ -1,6 +1,6 @@
 You can use the QRaft generator at any time from the frontend thanks to the dedicated global variable.
 
-Calling the variable will wether return a raw html img tag, or an error as a simple string.
+Calling the variable will return whether a raw HTML _<img>_ tag, or an error as a simple string.
 
 ## Basic usage
 
