@@ -25,11 +25,11 @@ Available options are :
 
 Example:
 
-    {{ craft.qraft.qr("Hello world, but in yellow", ({
+    {{ craft.qraft.qr("Hello world, but in yellow", {
         size: 720,
         format: 'webp',
         foregroundColor: '#ffea00',
         backgroundColor: '000000',
         foregroundOpacity: 88,
         alt: 'My yellow QR code'
-    }) }}
+    } }}
