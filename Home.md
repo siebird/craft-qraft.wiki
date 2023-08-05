@@ -17,7 +17,7 @@ QRaft uses the lightning-fast endroid/qrcode library to generate the QRs. You ca
 With QRaft PRO, you can alter the QR code's color, transparency, and even add your logo to the center of the QR code.
 In a very soon update, QRaft PRO will support customization presets to make it even easier to apply consistent styles to your QR codes.
 
-For a detailed guide on using these features, please check out the guide for [built-in generation](google.com).
+For a detailed guide on using these features, please check out the guide for [built-in generation](Using-the-built‐in-generator).
 
 ### Frontend QR code generation
 QRaft enables you to generate custom QR codes directly on the frontend of your website using its global variable, as easy as
