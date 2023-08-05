@@ -32,4 +32,4 @@ Example:
         backgroundColor: '000000',
         foregroundOpacity: 88,
         alt: 'My yellow QR code'
-    } }}
+    }) }}
