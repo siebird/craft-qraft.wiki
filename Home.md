@@ -2,7 +2,7 @@
 
 QRaft is an advanced QR code generator that seamlessly integrates with your CraftCMS installation, providing you with unlimited QR code generation capabilities without relying on external third-party tools.
 
-## [View QRaft on the Plugin Store](google.com)
+### [View QRaft on the Plugin Store](google.com)
 
 ## Features:
 
