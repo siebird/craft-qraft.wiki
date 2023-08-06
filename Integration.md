@@ -15,8 +15,9 @@ Request a QR code filepath by calling the appropriate service:
     $qrFilePath = Qraft::$plugin->generator->qr($content, $options);
 
 The `$options` array is optional. Without it, QRaft will default the QR to the neutral black and white and use the size defined in the plugin settings.
+
 All available options are described on the ["Frontend generation" page](Frontend-generation), as the Twig variable uses this very service itself.
 
 # Working with the result
 
-`Qraft::$plugin->generator->qr($content, $options)` returns the filepath of the generated QR code, saved in Craft's temporary folder with a unique name. 
+`Qraft::$plugin->generator->qr($content, $options)` returns the generated QR code's filepath, saved in Craft's temporary folder with a unique name. 
